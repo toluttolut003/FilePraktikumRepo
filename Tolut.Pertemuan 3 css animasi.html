@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="eng">
+<head>
+	<title>Pertemuan 3 CSS</title>
+ <style>
+	@keyframes animasi {
+		0%{bacground-color: white; left: 0px; top:0px;}
+		25%{background-color:blue; left: 200px; top:0px;}
+		50%{background-color:cyan; left: 0px; top:200px;}
+		100%{background-color:white; left: 0px: top:0px;}
+	}
+	.item1 {
+	width : 200px;
+	height: 200px;
+	background-color: white;
+	position relative;
+	animation: animasi;
+	animation-delay: 1s;
+	animation-duration:3s;
+	animation-iteration-count: infinite;
+	}	
+ </style>
+</head>
+
+<body>
+	<div class="container">
+		<div class="item1"></div>
+</div>
+
+</body>
+</html>
